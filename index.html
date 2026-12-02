@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Barber Lahlou | Coiffeur Homme à Oulfa Casablanca</title>
-    <meta name="description" content="Barber Lahlou à Oulfa Salouane, Casablanca : coupe homme 40 DH, taille de barbe 30 DH et brushing 20 DH. Photos, tarifs, WhatsApp et itinéraire.">
+    <meta name="description" content="Barber Lahlou à Oulfa Salouane, Casablanca : coiffeur homme, coupe, barbe, soins et photos du salon. WhatsApp et itinéraire.">
     <link rel="canonical" href="https://barberlahlou.com/">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
@@ -305,7 +305,7 @@
             width: 85%;
             background: #050505;
         }
-    </style>
+    .photo-catalogue{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;margin:0 auto 18px}.catalogue-photo{display:block;aspect-ratio:3/4;overflow:hidden;border:1px solid #d4af3766;border-radius:10px;background:#111;padding:0;cursor:zoom-in}.catalogue-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}.catalogue-photo:hover img{transform:scale(1.04)}.catalogue-photo:focus-visible{outline:2px solid #d4af37;outline-offset:2px}</style>
 </head>
 <body>
 
@@ -341,11 +341,7 @@
                 </div>
             </a>
 
-            <!-- Nos Tarifs (NOUVEAU) -->
-            <button onclick="openTarifs()" class="link-btn btn-tarifs">
-                <div class="icon-3d"><i class="fas fa-file-invoice-dollar text-xl"></i></div>
-                <span>NOS TARIFS 💸</span>
-            </button>
+            
 
             <!-- WhatsApp -->
             <a href="https://wa.me/212614660292" class="link-btn btn-whatsapp" target="_blank">
@@ -378,35 +374,8 @@
 
         <div class="divider"></div>
 
-        <!-- --- DIAPORAMA --- -->
-        <h3 class="gold-text text-[10px] uppercase tracking-[0.4em] mb-2 opacity-70">NOTRE TRAVAIL</h3>
-        <p class="text-[9px] text-gray-500 mb-2 uppercase">Glisser pour voir plus</p>
-        
-        <div class="diaporama-container" id="main-diaporama">
-            <div class="diaporama-track" id="diaporama-track">
-                <div class="slide" onclick="openLightbox(0)"><img src="https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg" alt="Barber Lahlou – Style 1" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(1)"><img src="https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg" alt="Barber Lahlou – Style 2" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(2)"><img src="https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg" alt="Barber Lahlou – Style 3" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(3)"><img src="https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg" alt="Barber Lahlou – Style 4" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(4)"><img src="https://i.postimg.cc/5y8K1Jyx/unnamed.jpg" alt="Barber Lahlou – Style 5" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(5)"><img src="https://i.postimg.cc/PJ1VhHJx/unnamed.png" alt="Barber Lahlou – Style 6" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(6)"><img src="https://i.postimg.cc/T1nNGx1x/unnamed-2.jpg" alt="Barber Lahlou – Style 7" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(7)"><img src="https://i.postimg.cc/5y8K1Jy9/unnamed-3.jpg" alt="Barber Lahlou – Style 8" decoding="async"></div>
-                <div class="slide" onclick="openLightbox(8)"><img src="https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg" alt="Barber Lahlou – Style 9" decoding="async"></div>
-            </div>
-            
-            <div class="diaporama-indicators" id="diaporama-indicators">
-                <div class="indicator active"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-                <div class="indicator"></div>
-            </div>
-        </div>
+        <!-- Catalogue photos -->
+<h3 class="gold-text text-[10px] uppercase tracking-[0.4em] mb-2 opacity-70">NOTRE TRAVAIL</h3><p class="text-[9px] text-gray-500 mb-3 uppercase">Touchez une photo pour l’agrandir</p><div class="photo-catalogue"><button type="button" class="catalogue-photo" onclick="openLightbox(0)" aria-label="Agrandir la photo 1"><img src="https://i.postimg.cc/5y8K1Jyx/unnamed.jpg" alt="Barber Lahlou – Photo 1" decoding="async" loading="eager"></button><button type="button" class="catalogue-photo" onclick="openLightbox(1)" aria-label="Agrandir la photo 2"><img src="https://i.postimg.cc/PJ1VhHJx/unnamed.png" alt="Barber Lahlou – Photo 2" decoding="async" loading="eager"></button><button type="button" class="catalogue-photo" onclick="openLightbox(2)" aria-label="Agrandir la photo 3"><img src="https://i.postimg.cc/T1nNGx1x/unnamed-2.jpg" alt="Barber Lahlou – Photo 3" decoding="async" loading="eager"></button><button type="button" class="catalogue-photo" onclick="openLightbox(3)" aria-label="Agrandir la photo 4"><img src="https://i.postimg.cc/5y8K1Jy9/unnamed-3.jpg" alt="Barber Lahlou – Photo 4" decoding="async" loading="lazy"></button><button type="button" class="catalogue-photo" onclick="openLightbox(4)" aria-label="Agrandir la photo 5"><img src="https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg" alt="Barber Lahlou – Photo 5" decoding="async" loading="lazy"></button><button type="button" class="catalogue-photo" onclick="openLightbox(5)" aria-label="Agrandir la photo 6"><img src="https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg" alt="Barber Lahlou – Photo 6" decoding="async" loading="lazy"></button><button type="button" class="catalogue-photo" onclick="openLightbox(6)" aria-label="Agrandir la photo 7"><img src="https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg" alt="Barber Lahlou – Photo 7" decoding="async" loading="lazy"></button><button type="button" class="catalogue-photo" onclick="openLightbox(7)" aria-label="Agrandir la photo 8"><img src="https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg" alt="Barber Lahlou – Photo 8" decoding="async" loading="lazy"></button><button type="button" class="catalogue-photo" onclick="openLightbox(8)" aria-label="Agrandir la photo 9"><img src="https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg" alt="Barber Lahlou – Photo 9" decoding="async" loading="lazy"></button></div>
 
         <nav aria-label="Explorer nos services à Casablanca" style="margin:24px 0 18px;text-align:center"><p style="color:#d4af37;font-size:12px;font-weight:800;letter-spacing:1.6px;margin-bottom:12px">BARBER LAHLOU · CASABLANCA</p><div style="display:flex;gap:9px;flex-wrap:wrap;justify-content:center"><a href="/oulfa/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Barber Oulfa</a><a href="/barbercasablanca/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Barber Casablanca</a><a href="/barberoulfa/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Barber Oulfa Salouane</a><a href="/coiffeur-homme-casablanca/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Coiffeur homme Casablanca</a><a href="/degrade-homme-casablanca/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Dégradé homme</a><a href="/taille-barbe-casablanca/" style="font-size:11px;border:1px solid #d4af3766;border-radius:30px;padding:8px 12px;color:#e6e6e6;text-decoration:none">Taille de barbe</a></div></nav>
         <p class="footer-text">© 2026 BARBER LAHLOU | TOUS DROITS RÉSERVÉS</p>
@@ -433,13 +402,6 @@
             <p class="text-[10px] text-gray-500 mt-6 tracking-widest uppercase opacity-40">GLISSER POUR DÉFILER</p>
         </div>
 
-        <!-- Modal Tarifs -->
-        <div id="tarifs-modal" onclick="closeTarifs()">
-            <div class="close-btn">&times;</div>
-            <img src="https://i.postimg.cc/D0JmWHXP/IMG-9888.jpg" alt="Nos Tarifs">
-            <p class="text-[10px] text-gray-500 mt-6 tracking-widest uppercase opacity-40">TAPER N'IMPORTE OÙ POUR FERMER</p>
-        </div>
-
         <!-- Modal WiFi -->
         <div id="wifi-modal-box">
             <h2 class="gold-text text-2xl mb-8">ACCÈS WIFI</h2>
@@ -464,67 +426,23 @@
     <script>
         // Images Array
         const images = [
-    "https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg",
-    "https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg",
-    "https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg",
-    "https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg",
     "https://i.postimg.cc/5y8K1Jyx/unnamed.jpg",
     "https://i.postimg.cc/PJ1VhHJx/unnamed.png",
     "https://i.postimg.cc/T1nNGx1x/unnamed-2.jpg",
     "https://i.postimg.cc/5y8K1Jy9/unnamed-3.jpg",
-    "https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg"
+    "https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg",
+    "https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg",
+    "https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg",
+    "https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg",
+    "https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg"
 ];
         
         const totalSlides = images.length;
-
-        // --- GESTION DU DIAPORAMA PRINCIPAL ---
-        let currentSlide = 0;
-        const track = document.getElementById('diaporama-track');
-        const indicators = document.querySelectorAll('.indicator');
-        
-        function updateDiaporama() {
-            track.style.transform = `translateX(-${currentSlide * 100}%)`;
-            indicators.forEach((ind, i) => {
-                ind.classList.toggle('active', i === currentSlide);
-            });
-        }
-
-        function nextSlide() {
-            currentSlide = (currentSlide + 1) % totalSlides;
-            updateDiaporama();
-        }
-
-        function prevSlide() {
-            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-            updateDiaporama();
-        }
-
-        let autoSlide = setInterval(nextSlide, 3500);
-
-        let sliderStartX = 0;
-        const mainDiaporama = document.getElementById('main-diaporama');
-
-        mainDiaporama.addEventListener('touchstart', (e) => {
-            sliderStartX = e.changedTouches[0].screenX;
-            clearInterval(autoSlide); 
-        }, {passive: true});
-
-        mainDiaporama.addEventListener('touchend', (e) => {
-            let sliderEndX = e.changedTouches[0].screenX;
-            let diff = sliderStartX - sliderEndX;
-
-            if (diff > 50) nextSlide(); 
-            else if (diff < -50) prevSlide(); 
-            
-            autoSlide = setInterval(nextSlide, 3500); 
-        }, {passive: true});
-
 
         // --- GESTION DU LIGHTBOX PLEIN ÉCRAN ---
         let lightboxIdx = 0;
         
         function openLightbox(idx) {
-            clearInterval(autoSlide); 
             lightboxIdx = idx;
             updateLightbox();
             document.getElementById('lightbox').style.display = 'flex';
@@ -534,8 +452,7 @@
         function closeLightbox() {
             document.getElementById('lightbox').style.display = 'none';
             document.body.style.overflow = 'auto';
-            autoSlide = setInterval(nextSlide, 3500); 
-        }
+            }
 
         function changeLightboxImage(step) {
             lightboxIdx = (lightboxIdx + step + totalSlides) % totalSlides;
@@ -571,17 +488,6 @@
             else if (diff < -50) changeLightboxImage(-1);
         }, {passive: true});
 
-        // --- GESTION TARIFS ---
-        function openTarifs() {
-            document.getElementById('tarifs-modal').style.display = 'flex';
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeTarifs() {
-            document.getElementById('tarifs-modal').style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
-
         // --- Clavier ---
         window.addEventListener('keydown', (e) => {
             if (document.getElementById('lightbox').style.display === 'flex') {
@@ -589,9 +495,7 @@
                 if (e.key === 'ArrowLeft') changeLightboxImage(-1);
                 if (e.key === 'Escape') closeLightbox();
             }
-            if (document.getElementById('tarifs-modal').style.display === 'flex') {
-                if (e.key === 'Escape') closeTarifs();
-            }
+            
         });
 
         // --- AUTRES UTILS ---
