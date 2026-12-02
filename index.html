@@ -384,22 +384,24 @@
         
         <div class="diaporama-container" id="main-diaporama">
             <div class="diaporama-track" id="diaporama-track">
-                <div class="slide" onclick="openLightbox(0)">
-                    <img src="https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg" alt="Style 1">
-                </div>
-                <div class="slide" onclick="openLightbox(1)">
-                    <img src="https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg" alt="Style 2">
-                </div>
-                <div class="slide" onclick="openLightbox(2)">
-                    <img src="https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg" alt="Style 3">
-                </div>
-                <div class="slide" onclick="openLightbox(3)">
-                    <img src="https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg" alt="Style 4">
-                </div>
+                <div class="slide" onclick="openLightbox(0)"><img src="https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg" alt="Barber Lahlou – Style 1" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(1)"><img src="https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg" alt="Barber Lahlou – Style 2" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(2)"><img src="https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg" alt="Barber Lahlou – Style 3" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(3)"><img src="https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg" alt="Barber Lahlou – Style 4" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(4)"><img src="https://i.postimg.cc/5y8K1Jyx/unnamed.jpg" alt="Barber Lahlou – Style 5" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(5)"><img src="https://i.postimg.cc/PJ1VhHJx/unnamed.png" alt="Barber Lahlou – Style 6" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(6)"><img src="https://i.postimg.cc/T1nNGx1x/unnamed-2.jpg" alt="Barber Lahlou – Style 7" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(7)"><img src="https://i.postimg.cc/5y8K1Jy9/unnamed-3.jpg" alt="Barber Lahlou – Style 8" decoding="async"></div>
+                <div class="slide" onclick="openLightbox(8)"><img src="https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg" alt="Barber Lahlou – Style 9" decoding="async"></div>
             </div>
             
             <div class="diaporama-indicators" id="diaporama-indicators">
                 <div class="indicator active"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
                 <div class="indicator"></div>
                 <div class="indicator"></div>
                 <div class="indicator"></div>
@@ -418,6 +420,11 @@
                 <div class="nav-arrow arrow-next" onclick="changeLightboxImage(1)"><i class="fas fa-chevron-right"></i></div>
             </div>
             <div class="lightbox-dots" id="lightbox-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
                 <div class="dot"></div>
                 <div class="dot"></div>
                 <div class="dot"></div>
@@ -457,11 +464,16 @@
     <script>
         // Images Array
         const images = [
-            "https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg",
-            "https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg",
-            "https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg",
-            "https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg"
-        ];
+    "https://i.postimg.cc/wjV9BGcv/photo-5883975969003998512-x.jpg",
+    "https://i.postimg.cc/3xB3wcC0/photo-5883975969003998513-w.jpg",
+    "https://i.postimg.cc/4x5X3SbY/photo-5883975969003998514-y.jpg",
+    "https://i.postimg.cc/fTtjHy8G/IMG-9047.jpg",
+    "https://i.postimg.cc/5y8K1Jyx/unnamed.jpg",
+    "https://i.postimg.cc/PJ1VhHJx/unnamed.png",
+    "https://i.postimg.cc/T1nNGx1x/unnamed-2.jpg",
+    "https://i.postimg.cc/5y8K1Jy9/unnamed-3.jpg",
+    "https://i.postimg.cc/rs5ZcTsV/unnamed-4.jpg"
+];
         
         const totalSlides = images.length;
 
