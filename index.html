@@ -310,45 +310,24 @@ body{isolation:isolate;background:#0b0b0b}.site-video-bg{position:fixed;inset:0;
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","@id":"https://barberlahlou.com/#salon","name":"Barber Lahlou","url":"https://barberlahlou.com/","telephone":"+212614660292","address":{"@type":"PostalAddress","streetAddress":"Oulfa Salouane","addressLocality":"Casablanca","addressCountry":"MA"},"description":"Salon de coiffure pour hommes et enfants à Oulfa Salouane, Casablanca. Coupe, dégradé, barbe, soins capillaires et soins du visage.","image":"https://i.postimg.cc/5y8K1Jyx/unnamed.jpg","paymentAccepted":"Espèces, carte bancaire"}</script>
 <style id="bl-intro-css">
-/* True cut-through reveal: the live page is behind the typography mask. */
-#bl-intro{display:none;position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden}
-.bl-intro-on #bl-intro{display:block}
-#bl-intro svg{display:block;width:100%;height:100%}
-#bl-mask{mask-type:luminance}
-#bl-intro text{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:150px;letter-spacing:-8px}
-#bl-intro-photo image{filter:grayscale(1)}
+/* Cinematic photo-in-type reveal; no video or animation dependency. */
+#bl-intro{display:none;position:fixed;inset:0;z-index:9999;overflow:hidden;background:#050505;pointer-events:none;isolation:isolate}
+.bl-intro-on #bl-intro{display:grid;place-items:center;animation:blCinemaExit 1500ms linear both}
+#bl-intro .bl-intro-type{position:relative;width:min(82vw,520px);transform-origin:50% 50%;animation:blCinemaZoom 1500ms cubic-bezier(.76,0,.22,1) both}
+#bl-intro .bl-intro-word{display:block;overflow:hidden}
+#bl-intro .bl-intro-word b{display:block;font-family:Arial,Helvetica,sans-serif;font-size:clamp(42px,18vw,120px);font-weight:900;text-align:center;line-height:.85;letter-spacing:-.075em;white-space:nowrap;color:#aaa;background-color:#aaa;background-image:url('https://i.postimg.cc/5y8K1Jyx/unnamed.jpg'),linear-gradient(125deg,#505050,#d2d2d2 44%,#666);background-size:100% auto,cover;background-repeat:no-repeat;background-position:center 38%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:grayscale(1) brightness(1.24) contrast(1.08);animation:blCinemaRise 490ms cubic-bezier(.16,1,.3,1) both}
+#bl-intro .bl-intro-word+ .bl-intro-word b{background-position:center 65%;animation-delay:95ms}
+#bl-intro .bl-intro-line{position:absolute;left:0;right:0;top:50%;height:1px;background:#929292;transform-origin:left;animation:blCinemaLine 620ms ease both}
+@keyframes blCinemaRise{from{transform:translateY(106%)}to{transform:translateY(0)}}
+@keyframes blCinemaLine{0%{transform:scaleX(0);opacity:.8}45%{transform:scaleX(1);opacity:.7}100%{transform:scaleX(1);opacity:0}}
+@keyframes blCinemaZoom{0%,56%{transform:scale(1)}93.333%{transform:scale(8.6)}100%{transform:scale(10)}}
+@keyframes blCinemaExit{0%,67%{opacity:1}93.333%{visibility:visible}100%{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.bl-intro-on #bl-intro{display:none}}
 </style>
 </head>
 <body>
-<div id="bl-intro" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false">
-<defs>
-<clipPath id="bl-row1"><rect x="90" y="345" width="820" height="145"/></clipPath>
-<clipPath id="bl-row2"><rect x="90" y="490" width="820" height="145"/></clipPath>
-<g id="bl-type-shape">
-<g clip-path="url(#bl-row1)"><g id="bl-rise1"><text x="110" y="475" textLength="780" lengthAdjust="spacingAndGlyphs">BARBER</text><rect x="126" y="419" width="12" height="22"/></g></g>
-<g clip-path="url(#bl-row2)"><g id="bl-rise2"><text x="110" y="620" textLength="780" lengthAdjust="spacingAndGlyphs">LAHLOU</text></g></g>
-</g>
-<mask id="bl-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" style="mask-type:luminance"><rect id="bl-mask-bg" fill="white"/><use href="#bl-type-shape" fill="black"/></mask>
-<clipPath id="bl-photo-clip"><use href="#bl-type-shape"/></clipPath>
-</defs>
-<rect id="bl-black" fill="#050505" mask="url(#bl-mask)"/>
-<g id="bl-intro-photo" clip-path="url(#bl-photo-clip)"><rect x="0" y="0" width="1000" height="1000" fill="#777"/><image href="https://i.postimg.cc/5y8K1Jyx/unnamed.jpg" x="110" y="345" width="780" height="290" preserveAspectRatio="xMidYMid slice"/></g>
-<path id="bl-line" d="M110 491H890" stroke="#888" stroke-width="1" opacity="0"/>
-</svg></div>
-<script>(()=>{const el=document.getElementById('bl-intro');if(!el)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('bl-cinema-v3')){el.remove();return}sessionStorage.setItem('bl-cinema-v3','1')}catch(e){}
-const svg=el.querySelector('svg'),shape=el.querySelector('#bl-type-shape'),row1=el.querySelector('#bl-rise1'),row2=el.querySelector('#bl-rise2'),photo=el.querySelector('#bl-intro-photo'),line=el.querySelector('#bl-line');
-const ratio=Math.max(.1,window.innerWidth/window.innerHeight),w=1000*Math.max(1,ratio),h=1000*Math.max(1,1/ratio),x=500-w/2,y=500-h/2;
-svg.setAttribute('viewBox',[x,y,w,h].join(' '));for(const id of ['bl-mask','bl-mask-bg','bl-black']){const node=el.querySelector('#'+id);for(const [k,v] of Object.entries({x,y,width:w,height:h}))node.setAttribute(k,v)}
-const clamp=v=>Math.max(0,Math.min(1,v)),ease=v=>1-Math.pow(1-clamp(v),3);let raf=0,timer=0,done=false;const finish=()=>{if(done)return;done=true;cancelAnimationFrame(raf);clearTimeout(timer);window.removeEventListener('pointerdown',finish);document.documentElement.classList.remove('bl-intro-on');el.remove()};
-row1.setAttribute('transform','translate(0 145)');row2.setAttribute('transform','translate(0 145)');
-document.documentElement.classList.add('bl-intro-on');window.addEventListener('pointerdown',finish,{once:true,passive:true});const start=performance.now();
-const render=now=>{if(done)return;const t=now-start;row1.setAttribute('transform','translate(0 '+(145*(1-ease(t/410)))+')');row2.setAttribute('transform','translate(0 '+(145*(1-ease((t-80)/410)))+')');line.setAttribute('opacity',String(.7*Math.sin(Math.PI*clamp(t/520))));
-const p=clamp((t-650)/850),focus=ease(p*2.3),zoom=Math.exp(Math.log(Math.max(260,w/5,h/9))*p*p);const fx=500+(132-500)*focus,fy=500+(430-500)*focus;shape.setAttribute('transform','translate(500 500) scale('+zoom+') translate('+(-fx)+' '+(-fy)+')');
-photo.setAttribute('opacity',String(1-ease((t-680)/260)));
-if(t>=1500){finish();return}raf=requestAnimationFrame(render)};
-raf=requestAnimationFrame(render);timer=setTimeout(finish,1650);
-})();</script>
+<div id="bl-intro" aria-hidden="true"><div class="bl-intro-type"><div class="bl-intro-word"><b>BARBER</b></div><div class="bl-intro-word"><b>LAHLOU</b></div><i class="bl-intro-line"></i></div></div>
+<script>(()=>{const el=document.getElementById('bl-intro');if(!el)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('bl-cinema-v2-refined')){el.remove();return}sessionStorage.setItem('bl-cinema-v2','1')}catch(e){}const finish=()=>{document.documentElement.classList.remove('bl-intro-on');window.removeEventListener('pointerdown',finish);el.remove()};el.addEventListener('animationend',e=>{if(e.target===el)finish()});window.addEventListener('pointerdown',finish,{once:true,passive:true});document.documentElement.classList.add('bl-intro-on');setTimeout(finish,1550)})();</script>
 <div class="site-video-bg" aria-hidden="true"><video id="site-background-video" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" tabindex="-1" src="https://pomf2.lain.la/f/0xdy4wng.mov"></video></div>
 <script>(()=>{const v=document.getElementById('site-background-video');v.muted=true;v.defaultMuted=true;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});else v.pause();})();</script>
 
