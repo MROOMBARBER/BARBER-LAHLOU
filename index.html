@@ -321,13 +321,19 @@ body{isolation:isolate;background:#0b0b0b}.site-video-bg{position:fixed;inset:0;
 @keyframes blCinemaRise{from{transform:translateY(106%)}to{transform:translateY(0)}}
 @keyframes blCinemaLine{0%{transform:scaleX(0);opacity:.8}45%{transform:scaleX(1);opacity:.7}100%{transform:scaleX(1);opacity:0}}
 @keyframes blCinemaZoom{0%,56%{transform:scale(1)}93.333%{transform:scale(8.6)}100%{transform:scale(10)}}
-@keyframes blCinemaExit{0%,67%{opacity:1}93.333%{visibility:visible}100%{opacity:0;visibility:hidden}}
+@keyframes blCinemaExit{0%,76%{opacity:1}100%{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.bl-intro-on #bl-intro{display:none}}
+@media(prefers-reduced-motion:no-preference){
+.bl-intro-on .premium-hero .hero-copy{animation:blHeroArrival 1500ms cubic-bezier(.22,1,.36,1) both}
+.bl-intro-on .premium-hero .hero-photo{animation:blPhotoArrival 1500ms cubic-bezier(.22,1,.36,1) both}
+@keyframes blHeroArrival{0%,78%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes blPhotoArrival{0%,65%{transform:scale(1.035)}100%{transform:scale(1)}}
+}
 </style>
 </head>
 <body>
 <div id="bl-intro" aria-hidden="true"><div class="bl-intro-type"><div class="bl-intro-word"><b>BARBER</b></div><div class="bl-intro-word"><b>LAHLOU</b></div><i class="bl-intro-line"></i></div></div>
-<script>(()=>{const el=document.getElementById('bl-intro');if(!el)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('bl-cinema-v2-refined')){el.remove();return}sessionStorage.setItem('bl-cinema-v2','1')}catch(e){}const finish=()=>{document.documentElement.classList.remove('bl-intro-on');window.removeEventListener('pointerdown',finish);el.remove()};el.addEventListener('animationend',e=>{if(e.target===el)finish()});window.addEventListener('pointerdown',finish,{once:true,passive:true});document.documentElement.classList.add('bl-intro-on');setTimeout(finish,1550)})();</script>
+<script>(()=>{const el=document.getElementById('bl-intro');if(!el)return;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('bl-cinema-v2-handoff')){el.remove();return}sessionStorage.setItem('bl-cinema-v2','1')}catch(e){}const finish=()=>{document.documentElement.classList.remove('bl-intro-on');window.removeEventListener('pointerdown',finish);el.remove()};el.addEventListener('animationend',e=>{if(e.target===el)finish()});window.addEventListener('pointerdown',finish,{once:true,passive:true});document.documentElement.classList.add('bl-intro-on');setTimeout(finish,1550)})();</script>
 <div class="site-video-bg" aria-hidden="true"><video id="site-background-video" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" tabindex="-1" src="https://pomf2.lain.la/f/0xdy4wng.mov"></video></div>
 <script>(()=>{const v=document.getElementById('site-background-video');v.muted=true;v.defaultMuted=true;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});else v.pause();})();</script>
 
