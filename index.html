@@ -309,8 +309,18 @@
 body{isolation:isolate;background:#0b0b0b}.site-video-bg{position:fixed;inset:0;width:100%;height:100%;overflow:hidden;z-index:-1;pointer-events:none;background:#0b0b0b}.site-video-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.site-video-bg::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.65)}.main-card{background:transparent}.service-grid article{background:rgba(15,15,15,.85)}@media(prefers-reduced-motion:reduce){.site-video-bg video{display:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","@id":"https://barberlahlou.com/#salon","name":"Barber Lahlou","url":"https://barberlahlou.com/","telephone":"+212614660292","address":{"@type":"PostalAddress","streetAddress":"Oulfa Salouane","addressLocality":"Casablanca","addressCountry":"MA"},"description":"Salon de coiffure pour hommes et enfants à Oulfa Salouane, Casablanca. Coupe, dégradé, barbe, soins capillaires et soins du visage.","image":"https://i.postimg.cc/5y8K1Jyx/unnamed.jpg","paymentAccepted":"Espèces, carte bancaire"}</script>
+<style id="bl-intro-css">
+#bl-intro{display:none;position:fixed;inset:0;z-index:9999;background:#080808;place-items:center;pointer-events:none;color:#d4af67;text-align:center}
+.bl-intro-on #bl-intro{display:grid;animation:blIntroExit 800ms ease forwards}
+#bl-intro span{font:700 clamp(24px,6vw,48px)/1.2 Georgia,serif;letter-spacing:.16em;animation:blIntroReveal 550ms ease both}
+@keyframes blIntroReveal{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes blIntroExit{0%,60%{opacity:1}100%{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.bl-intro-on #bl-intro{display:none}}
+</style>
 </head>
 <body>
+<div id="bl-intro" aria-hidden="true"><span>BARBER LAHLOU</span></div>
+<script>(()=>{try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('bl-intro-seen'))return;sessionStorage.setItem('bl-intro-seen','1');const el=document.getElementById('bl-intro');document.documentElement.classList.add('bl-intro-on');const finish=()=>{document.documentElement.classList.remove('bl-intro-on');el.remove()};el.addEventListener('animationend',e=>{if(e.target===el)finish()});setTimeout(finish,850)}catch(e){}})();</script>
 <div class="site-video-bg" aria-hidden="true"><video id="site-background-video" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto" tabindex="-1" src="https://pomf2.lain.la/f/0xdy4wng.mov"></video></div>
 <script>(()=>{const v=document.getElementById('site-background-video');v.muted=true;v.defaultMuted=true;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});else v.pause();})();</script>
 
