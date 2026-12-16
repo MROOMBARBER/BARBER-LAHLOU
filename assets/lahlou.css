@@ -305,9 +305,9 @@ footer nav{margin:35px 0 28px}
  :root{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
 }
-#intro{background:#060605;isolation:isolate}
-#intro[open],.signature,.stage{display:grid;place-items:center}
-.signature,.stage{position:absolute;inset:0}
+#intro{background:transparent;isolation:isolate}
+#intro[open],.signature{display:grid;place-items:center}
+.signature{position:absolute;inset:0}
 .signature{background:#060605;z-index:1;pointer-events:none}
 .bl-intro-type{position:relative;width:min(82vw,520px);transform-origin:center}
 .bl-intro-word{display:block;overflow:hidden}
@@ -329,20 +329,5 @@ footer nav{margin:35px 0 28px}
 @keyframes emblem{0%{opacity:0;clip-path:inset(0 50%)}30%,55%{opacity:1;clip-path:inset(0)}100%{opacity:0;clip-path:inset(0)}}
 @keyframes zoom{0%,57%{transform:scale(1)}100%{transform:scale(10)}}
 @keyframes cut-in{0%,76%{clip-path:inset(0)}100%{clip-path:inset(50% 0);visibility:hidden}}
-/* Opening film */
-#intro{background:radial-gradient(ellipse at 50% 47%,#211b12 0%,#0b0a09 47%,#050505 78%)}
 #intro::backdrop{background:transparent}
-#intro .stage{pointer-events:none}
-.scene{width:min(97vw,82svh,710px);text-align:center}
-.scene>svg{display:block;width:100%;height:auto}
 #intro .pass:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
-.caption{position:relative;margin:0 auto;display:grid;place-items:center}
-.caption>*{grid-area:1/1;transition:opacity .15s,transform .35s}
-.caption span{font-size:clamp(13px,1.4vw,19px);font-weight:700;text-transform:uppercase;letter-spacing:.35em;color:var(--gold)}
-.caption strong{opacity:0;transform:translateY(15px);font:400 clamp(29px,5vw,52px)/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
-.done .caption span{opacity:0;transform:translateY(-10px)}
-.done .caption strong{opacity:1;transform:none}
-.progress{height:2px;background:var(--foil);transform-origin:left;position:absolute;bottom:0;left:0;right:0}
-#intro.leaving{animation:open-site .31s ease-in forwards}
-@keyframes open-site{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(1.085)}}
-@media(prefers-reduced-motion:reduce){.signature{display:none}}
