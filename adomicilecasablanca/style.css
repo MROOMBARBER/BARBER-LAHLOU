@@ -6,20 +6,3 @@ body{isolation:isolate;background:#0b0b0b}.site-video-bg{position:fixed;inset:0;
 .zonegrid{gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}.zonegrid>a,.zonegrid>span{display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:55px;padding:12px 15px;border-radius:9px;font-weight:650;font-size:.96rem;line-height:1.25;color:var(--gold);border-color:#5a4a31;background:rgba(15,15,15,.88)}.zonegrid .zone-arrow{display:inline;flex:none;padding:0;border:0;background:none;font-size:1.35rem;line-height:1;color:var(--gold)}.zonegrid>span[aria-current]{border-color:var(--gold);background:rgba(75,56,27,.75);color:var(--white)}.zonegrid>span[aria-current]::after{content:"✓";color:var(--gold)}.booking-whatsapp{background:#25d366;border-color:#25d366;color:#092515;gap:9px;border-radius:8px;min-height:54px}.form select{min-height:54px;font-size:16px}.form small{text-align:center}@media(max-width:760px){.zonegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.zonegrid>a,.zonegrid>span{min-height:52px;padding:10px 12px}.booking{gap:14px}.form{gap:12px}}
 
 .home-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}.home-gallery a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.home-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}@media(max-width:760px){.home-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
-
-/* Premium refresh 2026 — existing background video and gallery untouched */
-:root{--premium-gold:#d7b66b}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{background-color:#080808}
-.top{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.hero{min-height:min(750px,85svh)}
-.hero h1{letter-spacing:-.055em;text-wrap:balance}
-.hero em{color:var(--premium-gold)}
-.home-gallery button{overflow:hidden;border-radius:14px;transition:transform .2s ease,border-color .2s ease}
-.home-gallery button:hover{transform:translateY(-3px);border-color:var(--premium-gold)}
-.home-gallery img{transition:transform .4s ease}
-.home-gallery button:hover img{transform:scale(1.04)}
-.btn{transition:transform .2s ease,filter .2s ease}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
-@media(max-width:700px){.hero{min-height:auto}.home-gallery{gap:10px}}
-@media(prefers-reduced-motion:reduce){.btn,.home-gallery button,.home-gallery img{transition:none}}
